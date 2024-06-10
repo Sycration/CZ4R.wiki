@@ -1,1 +1,1 @@
-Welcome to the CZ4R wiki!
+See [https://github.com/Sycration/CZ4R/wiki/Installation-and-setup](https://github.com/Sycration/CZ4R/wiki/Installation-and-setup) to get started

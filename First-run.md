@@ -8,4 +8,4 @@ Once the server is up and running, sign in with the username and password set in
 7. Navigate to Admin panel > Create and delete workers > Go
 8. Click on the original username
 9. Click on deactivate, and confirm this choice.
-10. Create as many workers as you need, filling in all the fields you need.
+10. Create as many workers as you need, filling in all the fields you need. They will have to change their passwords when they login.
